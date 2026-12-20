@@ -1,0 +1,5 @@
+*.sqlite*
+.gradle/
+build/
+local.properties
+*.jks
