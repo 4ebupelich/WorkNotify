@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' version '8.7.3' }
+android {
+ namespace 'ru.study.worknotify'
+ compileSdk 35
+ defaultConfig {
+  applicationId 'ru.study.worknotify'
+  minSdk 24
+  targetSdk 28
+  versionCode 1
+  versionName '1.0'
+ }
+}
