@@ -1,0 +1,18 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WorkNotify</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e6eeef;color:#122f38;font:16px Arial,sans-serif}main{max-width:480px;margin:auto;background:#f6f9fa;min-height:100vh;padding:0 22px 30px}
+header{display:flex;align-items:center;justify-content:space-between;padding:24px 0;font-weight:bold;letter-spacing:-.5px;font-size:20px}header b{display:flex;align-items:center;gap:9px}
+i{display:inline-block;background:#08685f;color:#c7fc8c;border-radius:12px;padding:8px;font:bold 20px Arial}
+button,input,textarea,select{font:inherit;border:0;border-radius:13px;width:100%;padding:15px;background:white;color:inherit}button{cursor:pointer;background:#09685f;color:white;font-weight:bold}button:disabled{opacity:.6}
+input,textarea,select{border:1px solid #cedbdd;margin:8px 0 20px}textarea{resize:vertical;height:145px}label,small{font-size:14px;font-weight:bold}small,p{color:#516970;line-height:1.55}h1{font-size:31px;letter-spacing:-1px;margin:12px 0}h2{font-size:20px}
+.link{width:auto;padding:7px 0;background:none;color:#08685f;font-size:14px}
+.hero{margin:22px 0 28px;background:#103e43;color:white;padding:25px;border-radius:22px}.hero p{color:#d8e8e7;margin:5px 0}.hero small{color:#c7fc8c;letter-spacing:1px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.item{display:block;color:inherit;background:white;margin:10px 0;text-align:left;border:1px solid #dfebeb;padding:16px;overflow-wrap:anywhere}
+.item strong{display:block;margin:10px 0 5px;font-size:17px}.item span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14px;color:#516970;font-weight:400}
+.item small{font-size:12px;color:#60737c}.new small:first-child{color:#08685f}.new small:first-child:before{content:'●  ';color:#089884}
+.note{padding:18px;background:#e1f3eb;border-radius:16px;color:#14514a;margin-top:22px;font-size:14px;line-height:1.6}
+article{overflow-wrap:anywhere}article p{white-space:pre-wrap;color:inherit;font-size:18px}
+#status{color:#a53624;margin:14px 0;font-size:15px}#status.ok{color:#08685f}
+.num{font-size:26px;border-radius:18px;background:#c7fc8c;color:#103e43;padding:9px 16px}
+</style><main><header><b><i>W</i> WorkNotify</b><button class="link" id="exit" hidden>Выйти</button></header><section></section><div role="status" id="status"></div></main><script src="/app.js"></script></html>
