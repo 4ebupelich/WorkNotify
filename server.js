@@ -70,7 +70,8 @@ function app(file=path.join(__dirname,'work.sqlite')){
     return reply(200,{u,items,count:items.filter(i=>!i.seen).length})
    }
    if(req.url==='/read'){
-    const result=sql('UPDATE deliveries SET seen=1,opened=COALESCE(opened,?) WHERE mid=? AND uid=?').run(now,Number(data.id),u.id)
+    if(!Number.isSafeInteger(data.id)||data.id<1)return reply(400,{error:'Неверный номер'})
+    const result=sql('UPDATE deliveries SET seen=1,opened=COALESCE(opened,?) WHERE mid=? AND uid=?').run(now,data.id,u.id)
     return result.changes?reply(200,{ok:true}):reply(404,{error:'Нет сообщения'})
    }
    if(req.url==='/send'){
@@ -89,3 +90,4 @@ function app(file=path.join(__dirname,'work.sqlite')){
 }
 module.exports=app
 if(require.main===module)app().listen(4255,'127.0.0.1',()=>console.log('WorkNotify   http://127.0.0.1:4255   Ctrl+C to stop'))
+
